@@ -32,7 +32,7 @@ Group of Prof. Robert Mullins · Supervisor: Hanna Foerster
 
 > 📄 **Securing Computer-Use Agents Against Branch Steering Attacks**<br>
 > G. Zingrillo, H. Foerster, I. Shumailov, Y. Zhao, R. Mullins<br>
-> *Agents in the Wild Workshop @ NeurIPS 2026* (accepted) · under review at *ICLR 2027*<br>
+> *ICLR 2027* (accepted), *Agents in the Wild Workshop @ NeurIPS 2026* <br>
 > 💻 Code: **[securing-cuas-against-branch-steering](https://github.com/giuliozing/securing-cuas-against-branch-steering)**
 
 **University of Oxford** — Visiting Student Researcher, Torr Vision Lab · *Feb 2026 – Jun 2026*<br>
